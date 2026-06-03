@@ -1,6 +1,6 @@
 import type {SubmitEvent} from 'react';
 import {useState} from "react";
-import {fetchWeather} from "../features/api/weatherActions.ts";
+import {fetchWeather} from "../features/api/weatherApi.ts";
 import {useAppDispatch} from "../app/hooks.ts";
 
 const Form = () => {
