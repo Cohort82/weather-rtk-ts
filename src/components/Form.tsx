@@ -9,7 +9,7 @@ const Form = () => {
 
     const handleClickSubmit = (e: SubmitEvent<HTMLFormElement>) => {
         e.preventDefault();
-        dispatch(putCity(city));
+        dispatch(putCity(city.toLowerCase().trim()));
         setCity('');
     }
 
